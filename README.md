@@ -1,7 +1,7 @@
 # helpful-links-and-info
 
 Just some links and info that I found helpful   
-Updated: 2027/12/18 
+Updated: 2026/12/18 
 
 ## [Learning Git](LearningGit.md)   
 ## [GitHub Links](GitHubLinks.md)   
