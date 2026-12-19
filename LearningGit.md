@@ -1,15 +1,15 @@
 # Learning Git
-### Learn Git with Bitbucket Cloud
+## Learn Git with Bitbucket Cloud
 [https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)   
-### Bitbucket .gitignore tutorials
+## Bitbucket .gitignore tutorials
 [https://www.atlassian.com/git/tutorials/gitignore](https://www.atlassian.com/git/tutorials/gitignore)   
-### Merge development branch with master
+## Merge development branch with master
 [https://stackoverflow.com/questions/14168677/merge-development-branch-with-master](https://stackoverflow.com/questions/14168677/merge-development-branch-with-master)   
-### Git: Delete a branch (local or remote)
+## Git: Delete a branch (local or remote)
 [https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote](https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote)   
-### Delete forked repo from GitHub
+## Delete forked repo from GitHub
 [https://stackoverflow.com/questions/11302639/delete-forked-repo-from-github](https://stackoverflow.com/questions/11302639/delete-forked-repo-from-github)   
-### Adding a remote
+## Adding a remote
 [https://help.github.com/en/articles/adding-a-remote](https://help.github.com/en/articles/adding-a-remote)   
 
 ---
